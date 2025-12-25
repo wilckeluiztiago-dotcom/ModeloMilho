@@ -1,0 +1,18 @@
+============================================================
+   MODELO ESTATÍSTICO DE PRODUÇÃO DE MILHO - RELATÓRIO FINAL
+============================================================
+Produção Nacional Total: 45.272.726,31 Toneladas
+Área Plantada Total: 6.604.704,01 Hectares
+Produtividade Média Nacional: 6,85 Ton/Ha
+
+Potencial de Produção Expandida: 59.204.511,03 Toneladas
+Incremento Potencial: 13.931.784,73 Toneladas (+30.77%)
+
+--- DESTAQUES ESTADUAIS ---
+Estado: MT | Produção: 7.283.749,98 Ton
+Estado: PR | Produção: 5.843.696,56 Ton
+Estado: GO | Produção: 5.611.741,36 Ton
+
+--- ANÁLISE DE RISCO ---
+Risco Médio de Quebra de Safra no País: 100.00%
+Estado com Maior Risco: AC (100.00%)
